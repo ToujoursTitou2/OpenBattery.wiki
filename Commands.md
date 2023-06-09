@@ -1,3 +1,6 @@
+# Commands
+### This page lists OpenBattery commands.
+
 * List of commands
 ```
 battery -h
