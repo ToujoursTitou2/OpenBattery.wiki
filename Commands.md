@@ -45,3 +45,7 @@ battery -sn
 ```
 battery -bq
 ```
+* Number of battery charge & discharge cycles
+```
+battery -cc
+```
