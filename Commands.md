@@ -49,3 +49,7 @@ battery -bq
 ```
 battery -cc
 ```
+* Name of battery manufacturer
+```
+batery -m
+```
