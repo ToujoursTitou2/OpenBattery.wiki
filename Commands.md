@@ -53,3 +53,7 @@ battery -cc
 ```
 battery -m
 ```
+* Battery model name
+```
+battery -mn
+```
