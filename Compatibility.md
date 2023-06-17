@@ -15,7 +15,8 @@
 * battery -bq : :+1:
 * battery -cc : :+1:
 * battery -m : :+1:
-* battery -mn : :+1: 
+* battery -mn : :+1:
+* battery -efd : :+1:  
 
 ### Debian 12
 * battery -h : :+1: 
