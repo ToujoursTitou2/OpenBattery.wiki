@@ -33,6 +33,7 @@
 * battery -cc : :+1:
 * battery -m : :+1:
 * battery -mn : :+1:  
+* battery -efd : :-1: 
 
 ### openSUSE Tumbleweed
 * battery -h : :+1: 
@@ -49,3 +50,4 @@
 * battery -cc : :+1:
 * battery -m : :+1:
 * battery -mn : :+1: 
+* battery -efd : :-1: 
