@@ -39,8 +39,8 @@
 * battery -h : :+1: 
 * battery -c : :+1:
 * battery -s : :+1:
-* battery -ef : :-1:
-* battery -en : :-1:
+* battery -ef : :+1:
+* battery -en : :+1:
 * battery -t : :+1:
 * battery -vn : :+1:
 * battery -ty : :+1:
@@ -50,4 +50,4 @@
 * battery -cc : :+1:
 * battery -m : :+1:
 * battery -mn : :+1: 
-* battery -efd : :-1: 
+* battery -efd : :+1: 
