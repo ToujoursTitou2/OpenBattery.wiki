@@ -13,11 +13,11 @@ battery -c
 ```
 battery -s
 ```
-* Total battery capacity in microampere-hours(µAh)
+* Total battery capacity
 ```
 battery -ef
 ```
-* Current battery capacity in microampere-hours(µAh)
+* Current battery capacity
 ```
 battery -en
 ```
@@ -57,7 +57,7 @@ battery -m
 ```
 battery -mn
 ```
-* Total battery design energy
+* Total battery design capacity
 ```
 battery -efd
 ```
