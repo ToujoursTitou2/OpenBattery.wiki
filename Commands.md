@@ -57,3 +57,7 @@ battery -m
 ```
 battery -mn
 ```
+* Total battery design energy
+```
+battery -efd
+```
