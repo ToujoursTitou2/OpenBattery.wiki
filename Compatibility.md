@@ -2,9 +2,9 @@
 ## this page lists all operating systems compatible with OpenBattery. By 'compatible' we mean that OpenBattery can find at least the required files just for it to be launch. Some features can be missing(contributions are welcome).
 
 ## Caption
-:+1: Work
+:+1: : Work
 
-:-1: Dosn't Work(for the moment)
+:-1: : Dosn't Work(for the moment)
 
 [?] : not tested
 
