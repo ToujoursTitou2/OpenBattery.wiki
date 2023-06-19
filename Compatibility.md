@@ -6,6 +6,9 @@
 :-1: Dosn't Work(for the moment)
 [?] : not tested
 
+
+***
+
 ### Arch
 * battery -h : :+1: 
 * battery -c : :+1:
