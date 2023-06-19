@@ -61,3 +61,7 @@ battery -mn
 ```
 battery -efd
 ```
+* Minimum voltage recommended by the manufacturer for optimal battery operation
+```
+battery -vmd
+```
