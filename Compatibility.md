@@ -4,7 +4,7 @@
 ## Caption
 :+1: : Work
 
-:-1: : Dosn't Work(for the moment)
+:-1: : Dosn't Work(yet)
 
 [?] : not tested
 
