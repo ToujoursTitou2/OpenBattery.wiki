@@ -20,19 +20,19 @@ Welcome to the OpenBattery wiki.
 | --------- | Debian 12 | openSUSE| Arch | Debian 12 | openSUSE|
 | --------- | --------- | --------- | --------- |
 | battery -h :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -c :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+| battery -c :+1:   | Cellule 4 | Cellule 5 | Cellule 6 |
 | battery -s :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
 | battery -ef :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
 | battery -en :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -t :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+| battery -t :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
 | battery -h :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -vn :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+| battery -vn :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
 | battery -ty :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -o :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+| battery -o :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
 | battery -sn :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -bq :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+| battery -bq :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
 | battery -cc :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -m :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+| battery -m :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
 | battery -mn :+1: :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
 | battery -efd :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
 | battery -vmd :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
