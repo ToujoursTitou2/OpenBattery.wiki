@@ -17,7 +17,10 @@ Welcome to the OpenBattery wiki.
 
 [?] : not tested
 
-
+| Arch | Debian 12 | openSUSE|
+| --------- | --------- | --------- |
+| battery -h :+1:   | Cellule 1 | Cellule 2 |
+| Ligne 2   | Cellule 3 | Cellule 4 |
 ### Arch
 * battery -h : :+1: 
 * battery -c : :+1:
