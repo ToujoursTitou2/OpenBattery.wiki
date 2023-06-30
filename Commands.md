@@ -1,1 +1,0 @@
-Suppression de la page [Commands] : Fusion avec une autre page similaire.
