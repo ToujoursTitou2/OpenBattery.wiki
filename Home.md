@@ -71,3 +71,116 @@ Welcome to the OpenBattery wiki.
 * battery -mn : :+1: 
 * battery -efd : :+1: 
 * battery -vmd : :+1:
+
+
+<!--Requirements-->
+# Requirements
+### This page contains all the prerequisites necessary to install and/or use OpenBattery
+```
+* GCC Compiler
+* Make
+* Unix-Like or GNU/Linux system
+* root permission on your system
+```
+
+
+<!--Verify-->
+# Verify
+## This page explains how to verify the integrity of the tarball by making sure it has not been tampered with or corrupted.
+
+### Requirements
+```
+sha256sum
+OpenBattery-vX.X.tar.gz
+sha256sum.txt
+```
+
+### Commands
+```
+sha256sum -c sha256sum.txt
+```
+
+### Expected result(if not, try again)
+```
+OpenBattery-vX.X.tar.gz: Success
+```
+
+
+<!--Installation-->
+# Installation
+### This page explains how to install OpenBattery.
+```
+git clone https://github.com/ToujoursTitou2/OpenBattery
+cd OpenBattery
+make
+```
+
+
+<!--Commands-->
+# Commands
+### This page lists OpenBattery commands.
+
+* List of commands
+```
+battery -h
+```
+* Current battery charge level in percentage
+```
+battery -c
+```
+* Current state of the battery(charged, charging, discharging)
+```
+battery -s
+```
+* Total battery capacity
+```
+battery -ef
+```
+* Current battery capacity
+```
+battery -en
+```
+* Type of technology used by the battery(ex : Li-ion, Li-pol, NiCd, etc...)
+```
+battery -t
+```
+* Current battery voltage
+```
+battery -vn
+```
+* Battery adapter type
+```
+battery -ty
+```
+* Battery adapter is currently connected or not
+```
+battery -o
+```
+* Battery serial number
+```
+battery -sn
+```
+* Quantity of batteries present on the system
+```
+battery -bq
+```
+* Number of battery charge & discharge cycles
+```
+battery -cc
+```
+* Name of battery manufacturer
+```
+battery -m
+```
+* Battery model name
+```
+battery -mn
+```
+* Total battery design capacity
+```
+battery -efd
+```
+* Minimum voltage recommended by the manufacturer for optimal battery operation
+```
+battery -vmd
+```
