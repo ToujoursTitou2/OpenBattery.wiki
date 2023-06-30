@@ -17,25 +17,29 @@ Welcome to the OpenBattery wiki.
 
 [?] : not tested
 
-| --------- | Debian 12 | openSUSE| Arch | Debian 12 | openSUSE|
-| --------- | --------- | --------- | --------- |
-| battery -h :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -c :+1:   | Cellule 4 | Cellule 5 | Cellule 6 |
-| battery -s :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -ef :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
-| battery -en :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -t :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
-| battery -h :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -vn :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
-| battery -ty :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -o :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
-| battery -sn :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -bq :+1:   | Cellule 3 | Cellule 2 | Cellule 3 |
-| battery -cc :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -m :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -mn :+1: :+1:   | Cellule 1 | Cellule 2 | Cellule 3 |
-| battery -efd :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
-| battery -vmd :+1:   | Cellule 3 | Cellule 4 | Cellule 3 |
+
+
+  | Arch | Debian 12 | openSUSE Tumbleweed
+-- | -- | -- | --
+-h | :+1: | :+1: | :+1:
+-c | :+1: | :+1: | :+1:
+-s | :+1: | :+1: | :+1:
+-ef | :+1: | :+1: | :+1:
+-en | :+1: | :+1: | :+1:
+-t | :+1: | :+1: | :+1:
+-vn | :+1: | :+1: | :+1:
+-ty | :+1: | :+1: | :+1:
+-o | :+1: | :+1: | :+1:
+-sn | :+1: | :+1: | :+1:
+-bq | :+1: | :+1: | :+1:
+-cc | :+1: | :+1: | :+1:
+-m | :+1: | :+1: | :+1:
+-mn | :+1: | :+1: | :+1:
+-efd | :+1: | :-1: | :+1:
+-vmd | :+1: | :+1: | :+1:
+
+
+
 ### Arch
 * battery -h : :+1: 
 * battery -c : :+1:
