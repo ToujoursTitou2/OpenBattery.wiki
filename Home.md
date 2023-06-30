@@ -1,3 +1,7 @@
 Welcome to the OpenBattery wiki.
 
-[Requirements](https://github.com/ToujoursTitou2/OpenBattery/wiki/Requirements)
+[Compatibility](#Compatibility)
+[Requirements](#Requirements)
+[Verify](#Verify)
+[Installation](#Installation)
+[Commands](#Commands)
