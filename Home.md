@@ -86,6 +86,7 @@ make
 # Commands
 ### This page lists OpenBattery commands.
 
+| Commande       | Description                                                      |
 |----------------|------------------------------------------------------------------|
 | battery -h     | * Current battery charge level in percentage                     |
 | battery -c     | * Current state of the battery (charged, charging, discharging)  |
