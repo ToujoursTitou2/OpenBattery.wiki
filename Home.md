@@ -17,10 +17,25 @@ Welcome to the OpenBattery wiki.
 
 [?] : not tested
 
-| Arch | Debian 12 | openSUSE|
-| --------- | --------- | --------- |
+| | Debian 12 | openSUSE| Arch | Debian 12 | openSUSE|
+| --------- | --------- | --------- | --------- |
 | battery -h :+1:   | Cellule 1 | Cellule 2 |
-| Ligne 2   | Cellule 3 | Cellule 4 |
+| battery -c :+1:   | Cellule 3 | Cellule 4 |
+| battery -s :+1:   | Cellule 1 | Cellule 2 |
+| battery -ef :+1:   | Cellule 3 | Cellule 4 |
+| battery -en :+1:   | Cellule 1 | Cellule 2 |
+| battery -t :+1:   | Cellule 3 | Cellule 4 |
+| battery -h :+1:   | Cellule 1 | Cellule 2 |
+| battery -vn :+1:   | Cellule 3 | Cellule 4 |
+| battery -ty :+1:   | Cellule 1 | Cellule 2 |
+| battery -o :+1:   | Cellule 3 | Cellule 4 |
+| battery -sn :+1:   | Cellule 1 | Cellule 2 |
+| battery -bq :+1:   | Cellule 3 | Cellule 4 |
+| battery -cc :+1:   | Cellule 1 | Cellule 2 |
+| battery -m :+1:   | Cellule 3 | Cellule 4 |
+| battery -mn :+1: :+1:   | Cellule 1 | Cellule 2 |
+| battery -efd :+1:   | Cellule 3 | Cellule 4 |
+| battery -vmd :+1:   | Cellule 3 | Cellule 4 |
 ### Arch
 * battery -h : :+1: 
 * battery -c : :+1:
