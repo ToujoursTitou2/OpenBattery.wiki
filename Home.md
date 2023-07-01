@@ -8,7 +8,7 @@ Welcome to the OpenBattery wiki.
 
 <!--#Compatiblity-->
 # Compatibility
-## this page lists all operating systems compatible with OpenBattery. By 'compatible' we mean that OpenBattery can find at least the required files just for it to be launch. Some features can be missing(contributions are welcome).
+## this section lists all operating systems compatible with OpenBattery. By 'compatible' we mean that OpenBattery can find at least the required files just for it to be launch. Some features can be missing(contributions are welcome).
 
 ## Caption
 :+1: : Work
@@ -41,7 +41,7 @@ Welcome to the OpenBattery wiki.
 
 <!--Requirements-->
 # Requirements
-### This page contains all the prerequisites necessary to install and/or use OpenBattery
+### This section contains all the prerequisites necessary to install and/or use OpenBattery
 ```
 * GCC Compiler
 * Make
@@ -52,7 +52,7 @@ Welcome to the OpenBattery wiki.
 
 <!--Verify-->
 # Verify
-## This page explains how to verify the integrity of the tarball by making sure it has not been tampered with or corrupted.
+## This section explains how to verify the integrity of the tarball by making sure it has not been tampered with or corrupted.
 
 ### Requirements
 ```
@@ -74,7 +74,7 @@ OpenBattery-vX.X.tar.gz: Success
 
 <!--Installation-->
 # Installation
-### This page explains how to install OpenBattery.
+### This section explains how to install OpenBattery.
 ```
 git clone https://github.com/ToujoursTitou2/OpenBattery
 cd OpenBattery
@@ -84,7 +84,7 @@ make
 
 <!--Commands-->
 # Commands
-### This page lists OpenBattery commands.
+### This section lists OpenBattery commands.
 
 | Commands       | Description                                                      |
 |----------------|------------------------------------------------------------------|
