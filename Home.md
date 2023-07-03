@@ -38,7 +38,6 @@ Welcome to the OpenBattery wiki.
 | battery -efd  | :+1:               | :+1:               | :+1:                |
 | battery -vmd  | :+1:               | :+1:               | :+1:                
 | battery -v    | [?]                | [?]                | [?]
-|
 
 
 <!--Requirements-->
