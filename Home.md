@@ -40,6 +40,7 @@ Welcome to the OpenBattery wiki.
 | battery -v    | [?]                | [?]                | [?]
 
 
+
 <!--Requirements-->
 # Requirements
 ### This section contains all the prerequisites necessary to install and/or use OpenBattery
