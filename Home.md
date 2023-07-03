@@ -36,7 +36,9 @@ Welcome to the OpenBattery wiki.
 | battery -m    | :+1:               | :+1:               | :+1:                |
 | battery -mn   | :+1:               | :+1:               | :+1:                |
 | battery -efd  | :+1:               | :+1:               | :+1:                |
-| battery -vmd  | :+1:               | :+1:               | :+1:                |
+| battery -vmd  | :+1:               | :+1:               | :+1:                
+| battery -v    | [?]                | [?]                | [?]
+|
 
 
 <!--Requirements-->
@@ -104,4 +106,5 @@ make
 | battery -mn    | Battery model name                                               |
 | battery -efd   | Total battery design capacity                                    |
 | battery -vmd   | Minimum voltage recommended by the manufacturer for optimal battery operation |
+| battery -v     | OpenBattery current version
 
