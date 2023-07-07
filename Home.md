@@ -78,7 +78,7 @@ OpenBattery-vX.X.tar.gz: Success
 # Installation
 ### This section explains how to install OpenBattery.
 ```
-git clone https://github.com/ToujoursTitou2/OpenBattery
+tar -xvf OpenBattery-vX.X.tar.gz
 cd OpenBattery
 make
 ```
