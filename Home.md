@@ -8,7 +8,7 @@ Welcome to the OpenBattery wiki.
 
 <!--#Compatiblity-->
 # Compatibility
-## this section lists all operating systems compatible with OpenBattery. By 'compatible' we mean that OpenBattery can find at least the required files just for it to be launch. Some features can be missing(contributions are welcome).
+## this section lists all tested operating systems compatible with OpenBattery. By 'compatible' we mean that OpenBattery can find at least the required files just for it to be launch. Some features can be missing(contributions are welcome).
 
 ## Caption
 :+1: : Work
