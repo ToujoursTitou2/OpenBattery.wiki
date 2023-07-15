@@ -19,26 +19,25 @@ Welcome to the OpenBattery wiki.
 
 
 
-|       | Arch               | Debian 12          | openSUSE Tumbleweed |
-|-------|--------------------|--------------------|---------------------|
-| battery -h    | :+1:               | :+1:               | :+1:                
-| battery -c    | :+1:               | :+1:               | :+1:               
-| battery -s    | :+1:               | :+1:               | :+1:               
-| battery -ef   | :+1:               | :+1:               | :+1:                
-| battery -en   | :+1:               | :+1:               | :+1:                
-| battery -t    | :+1:               | :+1:               | :+1:              
-| battery -vn   | :+1:               | :+1:               | :+1:                
-| battery -ty   | :+1:               | :+1:               | :+1:                
-| battery -o    | :+1:               | :+1:               | :+1:                
-| battery -sn   | :+1:               | :+1:               | :+1:                
-| battery -bq   | :+1:               | :+1:               | :+1:                
-| battery -cc   | :+1:               | :+1:               | :+1:                 
-| battery -m    | :+1:               | :+1:               | :+1:                
-| battery -mn   | :+1:               | :+1:               | :+1:                
-| battery -efd  | :+1:               | :+1:               | :+1:                
-| battery -vmd  | :+1:               | :+1:               | :+1:                
-| battery -v    | :+1:               | :+1:             | :+1:                  
-
+|       | Arch               | Debian 12          | openSUSE Tumbleweed | NixOS |
+|-------|--------------------|--------------------|---------------------|-------|
+| battery -h    | :+1:               | :+1:               | :+1:                |[?]|
+| battery -c    | :+1:               | :+1:               | :+1:                |[?]|
+| battery -s    | :+1:               | :+1:               | :+1:                |[?]|
+| battery -ef   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -en   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -t    | :+1:               | :+1:               | :+1:                |[?]|
+| battery -vn   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -ty   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -o    | :+1:               | :+1:               | :+1:                |[?]|
+| battery -sn   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -bq   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -cc   | :+1:               | :+1:               | :+1:                |[?]|
+| battery -m    | :+1:               | :+1:               | :+1:                |[?]|
+| battery -mn   | :+1:               | :+1:               | :+1:                ||?]|
+| battery -efd  | :+1:               | :+1:               | :+1:                |[?]|
+| battery -vmd  | :+1:               | :+1:               | :+1:                |[?]|
+| battery -v    | :+1:               | :+1:             | :+1:                  |[?]|
 
 
 <!--Requirements-->
