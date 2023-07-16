@@ -34,7 +34,7 @@ Welcome to the OpenBattery wiki.
 | battery -bq   | :+1:               | :+1:               | :+1:                |[?]|
 | battery -cc   | :+1:               | :+1:               | :+1:                |[?]|
 | battery -m    | :+1:               | :+1:               | :+1:                |[?]|
-| battery -mn   | :+1:               | :+1:               | :+1:                ||?]|
+| battery -mn   | :+1:               | :+1:               | :+1:                |[?]|
 | battery -efd  | :+1:               | :+1:               | :+1:                |[?]|
 | battery -vmd  | :+1:               | :+1:               | :+1:                |[?]|
 | battery -v    | :+1:               | :+1:             | :+1:                  |[?]|
