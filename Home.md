@@ -19,7 +19,7 @@ Welcome to the OpenBattery wiki.
 
 
 
-|       | Arch               | Debian 12          | openSUSE Tumbleweed | NixOS |
+|       | Arch               | Debian 12          | openSUSE Tumbleweed | Mint|
 |-------|--------------------|--------------------|---------------------|-------|
 | battery -h    | :+1:               | :+1:               | :+1:                |[?]|
 | battery -c    | :+1:               | :+1:               | :+1:                |[?]|
