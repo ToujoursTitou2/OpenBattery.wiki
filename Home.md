@@ -48,7 +48,7 @@ Welcome to the OpenBattery wiki.
 * Make
 * Tar
 * Unix-Like or GNU/Linux system
-* root permission on your system
+* Root permission on your system
 ```
 
 
