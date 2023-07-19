@@ -46,6 +46,7 @@ Welcome to the OpenBattery wiki.
 ```
 * GCC Compiler
 * Make
+* Tar
 * Unix-Like or GNU/Linux system
 * root permission on your system
 ```
